@@ -1,0 +1,2 @@
+/lessons/:lesson  /en/:lesson  301
+/lessons/*        /en/:splat   301
